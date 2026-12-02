@@ -1,0 +1,33 @@
+# ------------------------------------------------------------
+# .gitignore za kolegij PVT
+# Sve što je ovdje navedeno git NEĆE pratiti (ostaje samo lokalno).
+# ------------------------------------------------------------
+
+# --- Nastavni materijali (skripte, Excel tablice, PDF-ovi) ---
+docs/
+
+# --- Python: automatski generirane datoteke ---
+__pycache__/
+*.py[cod]
+
+# --- uv / virtualno okruženje (svatko ga radi sam s `uv sync`) ---
+.venv/
+venv/
+
+# --- IDE (Spyder, VS Code, PyCharm, Jupyter) ---
+.spyproject/
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# --- Office privremene/lock datoteke (nastaju dok je dokument otvoren) ---
+~$*
+
+# --- tNavigator: logovi koji se mijenjaju pri svakom pokretanju ---
+project.tnavfiles/*.log
+project.tnavfiles/*.err
+
+# --- Operativni sustav ---
+Thumbs.db
+desktop.ini
+.DS_Store

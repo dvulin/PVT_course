@@ -1,10 +1,8 @@
 # -*- coding: utf-8 -*-
 """
-25.11.2026. Uvod u PVT
-
-pV = nRT
+pV = ZnRT
 n = m/M
-p*M = rho*R*T
+p*M = rho*Z*R*T
 
 """
 import CoolProp.CoolProp as CP
